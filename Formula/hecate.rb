@@ -1,24 +1,24 @@
 class Hecate < Formula
   desc "Contract-first web API framework for Lua 5.5"
   homepage "https://github.com/hecate-framework/hecate"
-  version "0.1.0rc4-0"
+  version "0.1.0rc5-0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm? do
-      url "https://github.com/hecate-framework/hecate/releases/download/0.1.0rc4-0/hecate-0.1.0rc4-0-darwin-aarch64.tar.gz"
-      sha256 "e9324694f52343cae6ef7baa2dfcc400f8b9aed70d9a9016224b5e3d9ef289d5"
+      url "https://github.com/hecate-framework/hecate/releases/download/0.1.0rc5-0/hecate-0.1.0rc5-0-darwin-aarch64.tar.gz"
+      sha256 "eea26e98c3e8b5d75a7b5bddfb1ef908347d8e68af0849523f99f741c104a833"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? do
-      url "https://github.com/hecate-framework/hecate/releases/download/0.1.0rc4-0/hecate-0.1.0rc4-0-linux-aarch64.tar.gz"
-      sha256 "bfcde5d79a9c7da4602ad5e7ce14ae2d14325a6c45aecfe7ef3202f64f8aecbe"
+      url "https://github.com/hecate-framework/hecate/releases/download/0.1.0rc5-0/hecate-0.1.0rc5-0-linux-aarch64.tar.gz"
+      sha256 "0644d3b87e9dff1324c575d930387076a46fc1b74988341cba3eb19c75d005be"
     end
     if Hardware::CPU.intel? do
-      url "https://github.com/hecate-framework/hecate/releases/download/0.1.0rc4-0/hecate-0.1.0rc4-0-linux-x86_64.tar.gz"
-      sha256 "5ff33b9542c9d497bcc27b52120a7ee961f2bf426e95fb7ee1e62544ceead513"
+      url "https://github.com/hecate-framework/hecate/releases/download/0.1.0rc5-0/hecate-0.1.0rc5-0-linux-x86_64.tar.gz"
+      sha256 "c6fe11ae0ce42a78ca66b259be8e8267de9089464634da02402a6390a68335d3"
     end
   end
 
